@@ -1,0 +1,15 @@
+{
+  "name": "holla-relay",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Relay for Holla Back Yo! - rings nearby phones when they're out of Bluetooth range",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "test": "node test/smoke.mjs"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0",
+    "ws": "^8.18.0"
+  }
+}
