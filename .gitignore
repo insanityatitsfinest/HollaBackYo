@@ -9,3 +9,6 @@ captures/
 .kotlin/
 *.keystore
 *.jks
+
+# Local Firebase client config (copy from app/firebase.properties.example)
+/app/firebase.properties
